@@ -26,13 +26,9 @@ Users should be able to:
 
 ### Screenshot
 
-**Main State**
-
-![Main Page](./screenshot/screenshot-main.png)
-
-**Thank You State**
-
-![Submitted State](./screenshot/screenshot-submit.png)
+| Main State                            | Thank You State                         |
+| ------------------------------------- | --------------------------------------- |
+| ![](./screenshot/screenshot-main.png) | ![](./screenshot/screenshot-submit.png) |
 
 ### Links
 
