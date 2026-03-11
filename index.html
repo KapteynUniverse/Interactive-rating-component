@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -27,8 +27,14 @@
   </head>
   <body>
     <main>
+      <h1 class="sr-only">Interactive Rating Component</h1>
       <form>
-        <img src="./images/icon-star.svg" alt="" class="star" />
+        <img
+          src="./images/icon-star.svg"
+          alt=""
+          class="star"
+          aria-hidden="true"
+        />
         <h2>How did we do?</h2>
         <p>
           Please let us know how we did with your support request. All feedback
@@ -84,14 +90,16 @@
         </fieldset>
         <button>Submit</button>
       </form>
-      <div
+      <dialog
         class="modal"
-        role="dialog"
         aria-labelledby="dialogTitle"
         aria-describedby="dialogDesc"
-        aria-live="polite"
       >
-        <img src="./images/illustration-thank-you.svg" alt="" />
+        <img
+          src="./images/illustration-thank-you.svg"
+          alt=""
+          aria-hidden="true"
+        />
         <p>You selected <span class="selected-rating"></span> out of 5</p>
         <h2 id="dialogTitle">Thank you!</h2>
         <p id="dialogDesc">
@@ -99,7 +107,7 @@
           more support, don’t hesitate to get in touch!
         </p>
         <button class="close-modal">Go Back</button>
-      </div>
+      </dialog>
     </main>
     <script src="index.js"></script>
   </body>
